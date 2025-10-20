@@ -1,0 +1,38 @@
+/* Theme: Minimal white with pink accents - no pure black */
+:root {
+  --pink: #ff4d8d;
+  --pink-600: #ff4d8d;
+  --pink-500: #ff6fa4;
+  --pink-100: #ffe3ef;
+  --text-color: #444; /* Avoid pure black */
+  --border-color: #eaeaea;
+}
+
+* { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif; }
+
+body { color: var(--text-color); background-color: #fff; }
+
+.navbar-brand span { color: var(--text-color); }
+
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--pink-600);
+  --bs-btn-border-color: var(--pink-600);
+  --bs-btn-hover-bg: #ff3b82;
+  --bs-btn-hover-border-color: #ff3b82;
+}
+
+.badge-pink { background: var(--pink-100); color: var(--pink-600); }
+
+a { color: var(--pink-600); }
+a:hover { color: #ff3b82; }
+
+.card { border-color: var(--border-color); }
+
+.table thead th { background: #fafafa; }
+
+.nav-link.active, .nav-link:hover { color: var(--pink-600) !important; }
+
+.alert-danger { background: #ffe3e3; color: #a33; border-color: #ffd0d0; }
+
+.form-check-input:checked { background-color: var(--pink-600); border-color: var(--pink-600); }
